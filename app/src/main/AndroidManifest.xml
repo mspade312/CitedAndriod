@@ -1,0 +1,345 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="spadeapps.cited"
+    android:versionCode="22"
+    android:versionName="22.0">
+
+    <application
+        android:allowBackup="true"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:supportsRtl="true"
+        android:theme="@style/AppTheme">
+
+        <meta-data
+            android:name="com.google.android.gms.ads.APPLICATION_ID"
+            android:value="ca-app-pub-2206256185891076~8930450543"/>
+
+        <activity
+            android:name="spade.apps.cited.MLAFormats.Templates"
+            android:label="@string/app_name" >
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+        <activity
+            android:name="spade.apps.cited.APAFormats.APATemplates"
+            android:label="@string/app_name" >
+            <intent-filter>
+                <action android:name="spade.apps.cited.APAFormats.APATEMPLATES" />
+
+                <category android:name="android.intent.category.DEFAULT" />
+            </intent-filter>
+        </activity>
+        <activity
+            android:name="spade.apps.cited.ChicagoFormats.ChicagoTemplates"
+            android:label="@string/app_name" >
+            <intent-filter>
+                <action android:name="spade.apps.cited.ChicagoFormats.CHICAGOTEMPLATES" />
+
+                <category android:name="android.intent.category.DEFAULT" />
+            </intent-filter>
+        </activity>
+
+        <activity
+            android:name="spade.apps.cited.MLAFormats.CreateTemplateController"
+            android:label="Create" >
+            <intent-filter>
+                <action android:name="spade.apps.cited.CREATETEMPLATECONTROLLER" />
+
+                <category android:name="android.intent.category.DEFAULT" />
+            </intent-filter>
+        </activity>
+        <activity
+            android:name="spade.apps.cited.APAFormats.APACreateTemplateController"
+            android:label="Create" >
+            <intent-filter>
+                <action android:name="spade.apps.cited.APAFormats.APACREATETEMPLATECONTROLLER" />
+
+                <category android:name="android.intent.category.DEFAULT" />
+            </intent-filter>
+        </activity>
+        <activity
+            android:name="spade.apps.cited.ChicagoFormats.ChicagoCreateTemplateController"
+            android:label="Create" >
+            <intent-filter>
+                <action android:name="spade.apps.cited.ChicagoFormats.CHICAGOCREATETEMPLATECONTROLLER" />
+
+                <category android:name="android.intent.category.DEFAULT" />
+            </intent-filter>
+        </activity>
+
+        <activity
+            android:name="spade.apps.cited.PreviewCiteController"
+            android:label="Preview" >
+            <intent-filter>
+                <action android:name="spade.apps.cited.PREVIEWCITECONTROLLER" />
+
+                <category android:name="android.intent.category.DEFAULT" />
+            </intent-filter>
+        </activity>
+
+        <activity
+            android:name="spade.apps.multi.cite.MLAFormat.MLAMultiTemplates"
+            android:label="Select" >
+            <intent-filter>
+                <action android:name="spade.apps.multi.cite.MLAFormat.MLAMULTITEMPLATES" />
+
+                <category android:name="android.intent.category.DEFAULT" />
+            </intent-filter>
+        </activity>
+        <activity
+            android:name="spade.apps.multi.cite.APAFormat.APAMultiTemplates"
+            android:label="Select" >
+            <intent-filter>
+                <action android:name="spade.apps.multi.cite.APAFormat.APAMULTITEMPLATES" />
+
+                <category android:name="android.intent.category.DEFAULT" />
+            </intent-filter>
+        </activity>
+        <activity
+            android:name="spade.apps.multi.cite.ChicagoFormat.ChicagoMultiTemplates"
+            android:label="Select" >
+            <intent-filter>
+                <action android:name="spade.apps.multi.cite.ChicagoFormat.CHICAGOMULTITEMPLATES" />
+
+                <category android:name="android.intent.category.DEFAULT" />
+            </intent-filter>
+        </activity>
+
+        <activity
+            android:name="spade.apps.multi.cite.MLAFormat.MLAMultiCreate"
+            android:label="Create" >
+            <intent-filter>
+                <action android:name="spade.apps.multi.cite.MLAFormat.MLAMULTICREATE" />
+
+                <category android:name="android.intent.category.DEFAULT" />
+            </intent-filter>
+        </activity>
+        <activity
+            android:name="spade.apps.multi.cite.APAFormat.APAMultiCreate"
+            android:label="Create" >
+            <intent-filter>
+                <action android:name="spade.apps.multi.cite.APAFormat.APAMULTICREATE" />
+
+                <category android:name="android.intent.category.DEFAULT" />
+            </intent-filter>
+        </activity>
+        <activity
+            android:name="spade.apps.multi.cite.ChicagoFormat.ChicagoMultiCreate"
+            android:label="Create" >
+            <intent-filter>
+                <action android:name="spade.apps.multi.cite.ChicagoFormat.CHICAGOMULTICREATE" />
+
+                <category android:name="android.intent.category.DEFAULT" />
+            </intent-filter>
+        </activity>
+
+        <activity
+            android:name="spade.apps.multi.cite.EditMultiCite"
+            android:label="Edit Cite" >
+            <intent-filter>
+                <action android:name="spade.apps.multi.cite.EDITMULTICITE" />
+
+                <category android:name="android.intent.category.DEFAULT" />
+            </intent-filter>
+        </activity>
+        <activity
+            android:name="spade.apps.multi.cite.MultiCiteList"
+            android:label=" " >
+            <intent-filter>
+                <action android:name="spade.apps.multi.cite.MULTICITELIST" />
+
+                <category android:name="android.intent.category.DEFAULT" />
+            </intent-filter>
+        </activity>
+        <activity
+            android:name="spade.apps.multi.cite.MultiPreviewCite"
+            android:label="Preview" >
+            <intent-filter>
+                <action android:name="spade.apps.multi.cite.MULTIPREVIEWCITE" />
+
+                <category android:name="android.intent.category.DEFAULT" />
+            </intent-filter>
+        </activity>
+
+        <activity
+            android:name="spade.apps.reference.MLARefList"
+            android:label="@string/app_name" >
+            <intent-filter>
+                <action android:name="spade.apps.reference.MLAREFLIST" />
+
+                <category android:name="android.intent.category.DEFAULT" />
+            </intent-filter>
+        </activity>
+        <activity
+            android:name="spade.apps.reference.MLARef1"
+            android:label="@string/app_name" >
+            <intent-filter>
+                <action android:name="spade.apps.reference.MLAREF1" />
+
+                <category android:name="android.intent.category.DEFAULT" />
+            </intent-filter>
+        </activity>
+        <activity
+            android:name="spade.apps.reference.MLARef2"
+            android:label="@string/app_name" >
+            <intent-filter>
+                <action android:name="spade.apps.reference.MLAREF2" />
+
+                <category android:name="android.intent.category.DEFAULT" />
+            </intent-filter>
+        </activity>
+        <activity
+            android:name="spade.apps.reference.MLARef3"
+            android:label="@string/app_name" >
+            <intent-filter>
+                <action android:name="spade.apps.reference.MLAREF3" />
+
+                <category android:name="android.intent.category.DEFAULT" />
+            </intent-filter>
+        </activity>
+        <activity
+            android:name="spade.apps.reference.MLARef4"
+            android:label="@string/app_name" >
+            <intent-filter>
+                <action android:name="spade.apps.reference.MLAREF4" />
+
+                <category android:name="android.intent.category.DEFAULT" />
+            </intent-filter>
+        </activity>
+        <activity
+            android:name="spade.apps.reference.MLARef5"
+            android:label="@string/app_name" >
+            <intent-filter>
+                <action android:name="spade.apps.reference.MLAREF5" />
+
+                <category android:name="android.intent.category.DEFAULT" />
+            </intent-filter>
+        </activity>
+
+        <activity
+            android:name="spade.apps.reference.APARefList"
+            android:label="@string/app_name">
+            <intent-filter>
+                <action android:name="spade.apps.reference.APAREFLIST" />
+
+                <category android:name="android.intent.category.DEFAULT" />
+            </intent-filter>
+        </activity>
+        <activity
+            android:name="spade.apps.reference.APARef1"
+            android:label="@string/app_name">
+            <intent-filter>
+                <action android:name="spade.apps.reference.APAREF1" />
+
+                <category android:name="android.intent.category.DEFAULT" />
+            </intent-filter>
+        </activity>
+        <activity
+            android:name="spade.apps.reference.APARef2"
+            android:label="@string/app_name">
+            <intent-filter>
+                <action android:name="spade.apps.reference.APAREF2" />
+
+                <category android:name="android.intent.category.DEFAULT" />
+            </intent-filter>
+        </activity>
+        <activity
+            android:name="spade.apps.reference.APARef3"
+            android:label="@string/app_name">
+            <intent-filter>
+                <action android:name="spade.apps.reference.APAREF3" />
+
+                <category android:name="android.intent.category.DEFAULT" />
+            </intent-filter>
+        </activity>
+        <activity
+            android:name="spade.apps.reference.APARef4"
+            android:label="@string/app_name">
+            <intent-filter>
+                <action android:name="spade.apps.reference.APAREF4" />
+
+                <category android:name="android.intent.category.DEFAULT" />
+            </intent-filter>
+        </activity>
+        <activity
+            android:name="spade.apps.reference.APARef5"
+            android:label="@string/app_name">
+            <intent-filter>
+                <action android:name="spade.apps.reference.APAREF5" />
+
+                <category android:name="android.intent.category.DEFAULT" />
+            </intent-filter>
+        </activity>
+        <activity
+            android:name="spade.apps.reference.APARef6"
+            android:label="@string/app_name">
+            <intent-filter>
+                <action android:name="spade.apps.reference.APAREF6" />
+
+                <category android:name="android.intent.category.DEFAULT" />
+            </intent-filter>
+        </activity>
+        <activity
+            android:name="spade.apps.reference.APARef7"
+            android:label="@string/app_name">
+            <intent-filter>
+                <action android:name="spade.apps.reference.APAREF7" />
+
+                <category android:name="android.intent.category.DEFAULT" />
+            </intent-filter>
+        </activity>
+
+
+        <activity
+            android:name="spade.apps.reference.ChicagoRefList"
+            android:label="@string/app_name">
+            <intent-filter>
+                <action android:name="spade.apps.reference.CHICAGOREFLIST" />
+
+                <category android:name="android.intent.category.DEFAULT" />
+            </intent-filter>
+        </activity>
+        <activity
+            android:name="spade.apps.reference.ChicagoRef1"
+            android:label="@string/app_name">
+            <intent-filter>
+                <action android:name="spade.apps.reference.CHICAGOREF1" />
+
+                <category android:name="android.intent.category.DEFAULT" />
+            </intent-filter>
+        </activity>
+        <activity
+            android:name="spade.apps.reference.ChicagoRef2"
+            android:label="@string/app_name">
+            <intent-filter>
+                <action android:name="spade.apps.reference.CHICAGOREF2" />
+
+                <category android:name="android.intent.category.DEFAULT" />
+            </intent-filter>
+        </activity>
+        <activity
+            android:name="spade.apps.reference.ChicagoRef3"
+            android:label="@string/app_name">
+            <intent-filter>
+                <action android:name="spade.apps.reference.CHICAGOREF3" />
+
+                <category android:name="android.intent.category.DEFAULT" />
+            </intent-filter>
+        </activity>
+        <activity
+            android:name="spade.apps.reference.ChicagoRef4"
+            android:label="@string/app_name">
+            <intent-filter>
+                <action android:name="spade.apps.reference.CHICAGOREF4" />
+
+                <category android:name="android.intent.category.DEFAULT" />
+            </intent-filter>
+        </activity>
+
+
+    </application>
+
+</manifest>

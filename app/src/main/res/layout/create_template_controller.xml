@@ -1,0 +1,357 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:ads="http://schemas.android.com/apk/res-auto"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/background"
+    android:orientation="vertical">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical">
+
+        <com.google.android.material.appbar.AppBarLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <com.google.android.material.appbar.MaterialToolbar
+                android:id="@+id/topAppBarCreate"
+                android:layout_width="match_parent"
+                android:layout_height="?attr/actionBarSize"
+                app:itemBackground="@color/colorPrimary"
+                app:itemIconTint="@android:color/white"
+                app:itemTextColor="@android:color/white"
+                app:menu="@menu/mla_template_menu"
+                app:title="Create" />
+
+        </com.google.android.material.appbar.AppBarLayout>
+
+
+        <ScrollView
+            android:layout_width="match_parent"
+            android:layout_height="match_parent">
+
+            <LinearLayout
+                android:id="@+id/createCite"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical">
+                <TextView
+                    android:id="@+id/createTitleLabel"
+                    android:layout_width="match_parent"
+                    android:layout_height="45dp"
+                    android:gravity="center"
+                    android:text="Title Label"
+                    android:background="@color/colorPrimary"
+                    android:textColor="@android:color/white"
+                    android:textStyle="bold"
+                    android:textSize="18sp"
+                    android:fontFamily="@font/avenir_next_bold"
+                    />
+
+                <View
+                    android:layout_width="match_parent"
+                    android:layout_height="10dp" />
+
+                <com.google.android.gms.ads.AdView
+                    android:id="@+id/adViewCreate"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_alignParentBottom="true"
+                    android:layout_centerHorizontal="true"
+                    ads:adSize="SMART_BANNER"
+                    ads:adUnitId="ca-app-pub-2206256185891076/4360650148" />
+
+                <View
+                    android:layout_width="match_parent"
+                    android:layout_height="10dp" />
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:padding="10dp">
+
+                    <EditText
+                        android:id="@+id/titleText"
+                        android:layout_width="match_parent"
+                        android:layout_height="54dp"
+                        android:background="@drawable/cell_shadow"
+                        android:gravity="center"
+                        android:hint="Research Paper Title" />
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="20dp"
+                        android:orientation="vertical"></LinearLayout>
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="vertical">
+
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:orientation="horizontal"
+                            android:padding="10dp"
+                            android:weightSum="100">
+
+                            <TextView
+                                android:id="@+id/label1"
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:layout_weight="75"
+                                android:gravity="center"
+                                android:text="Label 1 "
+                                android:textColor="#000000"
+                                android:textStyle="bold" />
+
+                            <EditText
+                                android:id="@+id/feild1"
+                                android:layout_width="match_parent"
+                                android:layout_height="44dp"
+                                android:layout_weight="25"
+                                android:background="@drawable/cite_background"
+                                android:gravity="center"
+                                android:hint="Feild 1" />
+                        </LinearLayout>
+
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:orientation="horizontal"
+                            android:padding="10dp"
+                            android:weightSum="100">
+
+                            <TextView
+                                android:id="@+id/label2"
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:layout_weight="75"
+                                android:gravity="center"
+                                android:text="Label 2 "
+                                android:textColor="#000000"
+                                android:textStyle="bold" />
+
+                            <EditText
+                                android:id="@+id/feild2"
+                                android:layout_width="match_parent"
+                                android:layout_height="44dp"
+                                android:layout_weight="25"
+                                android:background="@drawable/cite_background"
+                                android:gravity="center"
+                                android:hint="feild 2" />
+                        </LinearLayout>
+
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:orientation="horizontal"
+                            android:padding="10dp"
+                            android:weightSum="100">
+
+                            <TextView
+                                android:id="@+id/label3"
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:layout_weight="75"
+                                android:gravity="center"
+                                android:text="label 3 "
+                                android:textColor="#000000"
+                                android:textStyle="bold" />
+
+                            <EditText
+                                android:id="@+id/feild3"
+                                android:layout_width="match_parent"
+                                android:layout_height="44dp"
+                                android:layout_weight="25"
+                                android:background="@drawable/cite_background"
+                                android:gravity="center"
+                                android:hint="feild 3" />
+                        </LinearLayout>
+
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:orientation="horizontal"
+                            android:padding="10dp"
+                            android:weightSum="100">
+
+                            <TextView
+                                android:id="@+id/label4"
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:layout_gravity="center"
+                                android:layout_weight="75"
+                                android:gravity="center"
+                                android:text="label 4 "
+                                android:textColor="#000000"
+                                android:textStyle="bold" />
+
+                            <EditText
+                                android:id="@+id/feild4"
+                                android:layout_width="match_parent"
+                                android:layout_height="44dp"
+                                android:layout_weight="25"
+                                android:background="@drawable/cite_background"
+                                android:gravity="center"
+                                android:hint="field 4" />
+                        </LinearLayout>
+
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:orientation="horizontal"
+                            android:padding="10dp"
+                            android:weightSum="100">
+
+                            <TextView
+                                android:id="@+id/label5"
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:layout_weight="75"
+                                android:gravity="center"
+                                android:text="label 5 "
+                                android:textColor="#000000"
+                                android:textStyle="bold" />
+
+                            <EditText
+                                android:id="@+id/feild5"
+                                android:layout_width="match_parent"
+                                android:layout_height="44dp"
+                                android:layout_weight="25"
+                                android:background="@drawable/cite_background"
+                                android:gravity="center"
+                                android:hint="feild 5" />
+                        </LinearLayout>
+
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:orientation="horizontal"
+                            android:padding="10dp"
+                            android:weightSum="100">
+
+                            <TextView
+                                android:id="@+id/label6"
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:layout_weight="75"
+                                android:gravity="center"
+                                android:text="label 6 "
+                                android:textColor="#000000"
+                                android:textStyle="bold" />
+
+                            <EditText
+                                android:id="@+id/feild6"
+                                android:layout_width="match_parent"
+                                android:layout_height="44dp"
+                                android:layout_weight="25"
+                                android:background="@drawable/cite_background"
+                                android:gravity="center"
+                                android:hint="feild 6" />
+                        </LinearLayout>
+
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:orientation="horizontal"
+                            android:padding="10dp"
+                            android:weightSum="100">
+
+                            <TextView
+                                android:id="@+id/label7"
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:layout_weight="75"
+                                android:gravity="center"
+                                android:text="label 7 "
+                                android:textColor="#000000"
+                                android:textStyle="bold" />
+
+                            <EditText
+                                android:id="@+id/feild7"
+                                android:layout_width="match_parent"
+                                android:layout_height="44dp"
+                                android:layout_weight="25"
+                                android:background="@drawable/cite_background"
+                                android:gravity="center"
+                                android:hint="feild 7" />
+                        </LinearLayout>
+
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:orientation="horizontal"
+                            android:padding="10dp"
+                            android:weightSum="100">
+
+                            <TextView
+                                android:id="@+id/label8"
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:layout_weight="75"
+                                android:gravity="center"
+                                android:text="label 8 "
+                                android:textColor="#000000"
+                                android:textStyle="bold" />
+
+                            <EditText
+                                android:id="@+id/feild8"
+                                android:layout_width="match_parent"
+                                android:layout_height="44dp"
+                                android:layout_weight="25"
+                                android:background="@drawable/cite_background"
+                                android:gravity="center"
+                                android:hint="feild 8" />
+                        </LinearLayout>
+
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:orientation="horizontal"
+                            android:padding="10dp"
+                            android:weightSum="100">
+
+                            <TextView
+                                android:id="@+id/label9"
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:layout_weight="75"
+                                android:gravity="center"
+                                android:text="label 9 "
+                                android:textColor="#000000"
+                                android:textStyle="bold" />
+
+                            <EditText
+                                android:id="@+id/feild9"
+                                android:layout_width="match_parent"
+                                android:layout_height="44dp"
+                                android:layout_weight="25"
+                                android:background="@drawable/cite_background"
+                                android:gravity="center"
+                                android:hint="feild 9" />
+                        </LinearLayout>
+                    </LinearLayout>
+                </LinearLayout>
+
+            </LinearLayout>
+
+        </ScrollView>
+
+    </LinearLayout>
+    <com.google.android.material.bottomnavigation.BottomNavigationView
+        android:id="@+id/bottom_navigationCreate"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_alignParentBottom="true"
+        app:itemBackground="@color/colorPrimary"
+        app:itemIconTint="@android:color/white"
+        app:itemTextColor="@android:color/white"
+        app:menu="@menu/bottom_navigation_menu"
+        />
+
+</RelativeLayout>

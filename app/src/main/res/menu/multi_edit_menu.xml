@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+<item
+        android:id="@+id/deleteButton"
+        android:icon="@drawable/ic_action_discard"
+        android:orderInCategory="1"
+        app:showAsAction="always"
+        android:title="Delete"/>
+
+    <item
+        android:id="@+id/sendButton"
+        android:icon="@drawable/ic_action_send_now"
+        android:orderInCategory="2"
+        app:showAsAction="always"
+        android:title="Send"/>
+    <item
+        android:id="@+id/saveButton"
+        android:icon="@drawable/ic_action_save"
+        android:orderInCategory="3"
+        app:showAsAction="always"
+        android:title="Save"/>
+
+
+
+</menu>

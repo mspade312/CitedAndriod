@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TextView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/multiCiteText"
+    android:layout_width="fill_parent"
+    android:layout_height="110dp"
+    android:background="@drawable/cell_shadow"
+    android:paddingLeft="16dp"
+    android:paddingTop="15dp"
+    android:textSize="18sp"
+    >
+
+</TextView>
